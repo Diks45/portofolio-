@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portofolio Andika Prasetia Prayoga, lulusan RPL 2026. Proyek web, sistem POS, integrasi AI, mobile, game, dan desain motion.">
 <title>Andika Prasetia Prayoga — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -380,6 +381,48 @@
     #projects .tab-btn{padding:12px 3px;flex:1;font-size:clamp(10px,2.9vw,13px);letter-spacing:0}
     .flyer-stage video{width:min(90%,38vh)}
   }
+
+  /* Diks AI case study and recruiter-focused portfolio refresh */
+  :root{--accent:#bc4b14}
+  .hero h1{font-size:clamp(40px,6.3vw,88px);line-height:.94}
+  .hero h1 .thin{-webkit-text-stroke:1.1px var(--ink)}
+  .hero-sub{max-width:560px;font-size:16px}
+  .hero-tags span{background:#fff}
+  .section[id]{scroll-margin-top:88px}
+  .project-intro{max-width:660px;color:var(--ink-soft);line-height:1.65;font-size:14px;margin:-28px 0 28px}
+  .diks-card.show{display:grid;grid-column:1/-1;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:stretch;background:#fff}
+  .diks-card .proj-info{align-self:center;padding:clamp(25px,4vw,48px)}
+  .diks-card .proj-info h3{font-size:clamp(26px,3.5vw,38px);line-height:1.12}
+  .diks-card .proj-info p{font-size:14px;line-height:1.65}
+  .diks-card .diks-cta{display:inline-flex;align-items:center;gap:10px;margin-top:19px;padding:10px 17px;background:#10100f;color:#fff;border-radius:999px;font-weight:700;font-size:13px}
+  .diks-card .proj-info .cat{color:#8a390c}
+  .diks-card:focus-visible,.btn-primary:focus-visible,.nav-links a:focus-visible,.nav-cta:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+  #diks-ai{scroll-margin-top:85px}
+  .diks-art{min-height:240px;aspect-ratio:auto;isolation:isolate;display:grid;place-items:center;background:radial-gradient(ellipse at 76% 22%,#8c3511 0%,#352014 31%,#100d0b 65%,#090807 100%);color:#fff;overflow:hidden}
+  .diks-art::before{background:none}
+  .diks-orb{width:clamp(115px,19vw,215px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 33% 25%,#fff4aa 0%,#ffc263 15%,#e96317 40%,#8b220a 65%,#1f0a05 84%);box-shadow:0 0 42px #f87a2840,0 0 100px #f64e1e26,inset -17px -22px 32px #100704cc;transition:transform .6s var(--ease)}
+  .diks-card:hover .diks-orb{transform:scale(1.06)}
+  .diks-art .diks-brand{position:absolute;top:22px;left:22px;font:800 15px/1 'Archivo',sans-serif;letter-spacing:.1em}
+  .diks-art .diks-brand small{display:block;font:500 11px/1.4 'Space Grotesk',sans-serif;color:#efc3a5;letter-spacing:0;margin-top:5px}
+  .diks-art .diks-caption{position:absolute;bottom:20px;left:22px;right:22px;display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#f3d5ba;letter-spacing:.03em}
+  .diks-art .corner{background:#e96826;color:#fff}
+  .diks-points{list-style:none;display:grid;gap:8px;margin:14px 0 0;color:var(--ink-soft);font-size:13px;line-height:1.5}
+  .diks-points li{position:relative;padding-left:16px}
+  .diks-points li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--accent);border-radius:50%}
+  .proj-card:not(a) .proj-visual .corner{display:none}
+  .contact-grid .c-val{overflow-wrap:anywhere}
+  @media(max-width:900px){.diks-card.show{grid-template-columns:1fr}.diks-art{min-height:260px;aspect-ratio:16/10}.diks-orb{width:clamp(120px,32vw,215px)}}
+  @media(max-width:560px){
+    .hero{padding:126px 0 50px}.hero-sub{margin-top:20px}.hero-actions{margin-top:25px}
+    .nav-pill{max-width:calc(100vw - 24px);padding:7px 8px 7px 13px;gap:6px}.brand{font-size:11px}
+    .nav-links{display:flex}.nav-links a{padding:8px 10px;font-size:11px}.nav-links a:not([href="#projects"]){display:none}
+    .nav-cta{display:inline-flex;margin-left:0;padding:8px 11px;font-size:11px}
+    .section{padding:74px 0}.stat-grid{margin-top:26px}.stat-cell{padding:20px 12px}.stat-cell span{font-size:10px}
+    .project-intro{margin-top:-10px;margin-bottom:22px}
+    .diks-card .proj-info{padding:24px 20px 27px}.diks-art{min-height:225px}.diks-orb{width:136px}.diks-art .diks-caption{font-size:10px}
+    .diks-card .proj-info h3{font-size:27px}.hero-tags{gap:7px;margin-top:20px}
+  }
+
 </style>
 </head>
 <body>
@@ -400,20 +443,19 @@
 <header class="hero" id="home">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow reveal">SOFTWARE ENGINEER &amp; WEB DEVELOPER</div>
+      <div class="eyebrow reveal">JUNIOR WEB &amp; AI DEVELOPER</div>
       <h1 class="reveal reveal-d1">
-        EXPLORE MY
-        <span class="thin">PORTFOLIO</span>
+        ANDIKA
+        <span class="thin">PRAYOGA</span>
       </h1>
       <p class="hero-sub reveal reveal-d2">
-        Lulusan SMK Rekayasa Perangkat Lunak yang senang membangun hal-hal nyata — dari website,
-        aplikasi mobile, chatbot AI, sampai game. Berikut kumpulan proyek yang pernah saya kerjakan.
+        Lulusan SMK Rekayasa Perangkat Lunak tahun 2026. Saya membangun web, sistem kasir, dan aplikasi AI yang bisa langsung dicoba. Terbuka untuk posisi junior web developer, IT support, dan pengembangan aplikasi.
       </p>
       <div class="hero-tags reveal reveal-d3">
         <span>Web Development</span>
         <span>Mobile App</span>
         <span>Game Dev</span>
-        <span>AI Integration</span>
+        <span>AI &amp; API Integration</span>
       </div>
       <div class="hero-actions reveal reveal-d4">
         <a href="#projects" class="btn-primary">Lihat Proyek →</a>
@@ -429,7 +471,7 @@
         <span class="dot"></span>
         <div>
           <b>Open to Work</b>
-          <span>Software Engineer</span>
+          <span>Junior Developer · IT Support</span>
         </div>
       </div>
     </div>
@@ -451,14 +493,12 @@
           sampai menyusun antarmuka yang enak dipakai.
         </p>
         <p>
-          Selain web, saya juga bereksperimen dengan pengembangan mobile (Flutter, Kodular), integrasi AI
-          chatbot, dan pernah membangun game bersama tim di ajang Global Game Jam Tasikmalaya. Saya percaya
-          cara terbaik belajar adalah dengan membuat proyek nyata dan menyelesaikannya sampai selesai.
+          Saya juga bereksperimen dengan integrasi AI dan pengembangan mobile (Flutter, Kodular), serta membuat game bersama tim di Global Game Jam Tasikmalaya. Saat PKL di Cikara Studio, saya membantu entri dan pengecekan data Coretax, menjaga ketelitian catatan, dan berkoordinasi dengan tim.
         </p>
 
         <div class="stat-grid">
-          <div class="stat-cell"><b>10+</b><span>Proyek &amp; Karya</span></div>
-          <div class="stat-cell"><b>6+</b><span>Tech Stack Dikuasai</span></div>
+          <div class="stat-cell"><b>10</b><span>Proyek &amp; Karya</span></div>
+          <div class="stat-cell"><b>3</b><span>Kategori Proyek</span></div>
           <div class="stat-cell"><b>2026</b><span>Tahun Kelulusan</span></div>
         </div>
       </div>
@@ -470,7 +510,7 @@
         </div>
         <div class="side-card">
           <b>Mobile &amp; AI</b>
-          <p>Flutter, Kodular, dan integrasi AI chatbot lewat OpenRouter API.</p>
+          <p>Flutter, Kodular, JavaScript, integrasi API model AI, dan backend Vercel.</p>
         </div>
         <div class="side-card">
           <b>Game Development</b>
@@ -484,7 +524,7 @@
 <section class="section" id="projects" style="padding-top:20px;">
   <div class="wrap">
     <div class="head-row reveal">
-      <h2>Featured <span class="arrow-circ">↗</span> Project</h2>
+      <h2>Featured <span class="arrow-circ">↗</span> Projects</h2>
       <div class="tabs">
         <button class="tab-btn active" data-tab="web">Web &amp; POS</button>
         <button class="tab-btn" data-tab="mobile">Mobile &amp; Game</button>
@@ -492,7 +532,29 @@
       </div>
     </div>
 
+    <p class="project-intro">Proyek pilihan yang menunjukkan proses pengembangan produk, integrasi backend, dan antarmuka yang responsif. Demo yang tersedia dapat dibuka langsung.</p>
     <div class="project-grid" id="projectGrid">
+      <!-- FEATURED AI / WEB -->
+      <a class="proj-card show diks-card" data-cat="web mobile" id="diks-ai" href="https://diks-ai-web-andika.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Coba demo web Diks AI di tab baru">
+        <div class="proj-visual diks-art" aria-hidden="true">
+          <span class="diks-brand">DIKS AI<small>Asisten AI pribadi</small></span>
+          <div class="diks-orb"></div>
+          <span class="corner">↗</span>
+          <div class="diks-caption"><span>Konsep visual antarmuka</span><span>WEB · PWA</span></div>
+        </div>
+        <div class="proj-info">
+          <div class="cat">Featured · AI web app · Prototipe aktif</div>
+          <h3>Diks AI</h3>
+          <p>Asisten AI berbasis web yang berawal dari aplikasi Android Kodular, lalu dikembangkan menjadi antarmuka mobile-first dengan dukungan model AI melalui API dan backend Vercel.</p>
+          <ul class="diks-points">
+            <li>Chat dengan pilihan model, riwayat lokal, dan input suara pada browser yang mendukung.</li>
+            <li>Buat dan unduh dokumen PDF, DOCX, ZIP, XLSX, serta format teks lainnya.</li>
+            <li>Memori dan persona yang dapat diimpor, diedit, serta diekspor secara lokal.</li>
+          </ul>
+          <div class="proj-tags"><span>JavaScript</span><span>Vercel</span><span>API Integration</span><span>PWA</span></div>
+          <span class="diks-cta">Coba Diks AI ↗</span>
+        </div>
+      </a>
       <!-- WEB -->
       <a class="proj-card show saji-link" data-cat="web" href="https://saji-dapur-nusantara.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Buka demo Saji — Dapur Nusantara di tab baru">
         <div class="proj-visual saji-art">
@@ -533,7 +595,7 @@
         <div class="proj-info">
           <div class="cat">Website · Personal Project</div>
           <h3>TasikTour</h3>
-          <p>Website pariwisata Tasikmalaya, 23 destinasi lengkap dengan rating &amp; komentar pengguna.</p>
+          <p>Katalog 23 destinasi wisata Tasikmalaya dengan halaman detail, ulasan pengguna, serta dashboard pengelolaan konten.</p>
           <div class="proj-tags"><span>PHP</span><span>SQLite</span><span>Tailwind</span></div>
         </div>
       </div>
@@ -569,16 +631,6 @@
       </div>
 
       <!-- MOBILE / GAME -->
-      <div class="proj-card" data-cat="mobile" style="--vc:#171717;">
-        <div class="proj-visual"><span class="glyph">DA</span><span class="corner">↗</span></div>
-        <div class="proj-info">
-          <div class="cat">Mobile App · Personal Project</div>
-          <h3>Diks AI</h3>
-          <p>Aplikasi AI chat pribadi berbasis Kodular, terhubung ke OpenRouter API.</p>
-          <div class="proj-tags"><span>Kodular</span><span>OpenRouter API</span></div>
-        </div>
-      </div>
-
       <div class="proj-card" data-cat="mobile" style="--vc:#202020;">
         <div class="proj-visual"><span class="glyph">FK</span><span class="corner">↗</span></div>
         <div class="proj-info">
@@ -627,7 +679,7 @@
       </div>
       <div class="service-row">
         <span class="num">04</span>
-        <div><h3>AI Chatbot Integration</h3><div class="service-sub">OpenRouter API</div></div>
+        <div><h3>AI Chatbot Integration</h3><div class="service-sub">Integrasi model AI, API backend, dan antarmuka chat</div></div>
         <span class="go">↗</span>
       </div>
       <div class="service-row">
@@ -698,7 +750,7 @@
     });
     if(tab!=='motion') document.querySelectorAll('.flyer-stage video').forEach(v=>v.pause());
     cards.forEach(c=>{
-      const match = c.dataset.cat === tab;
+      const match = c.dataset.cat.split(/\s+/).includes(tab);
       c.classList.toggle('show', match);
       c.classList.remove('anim');
     });
@@ -716,9 +768,9 @@
   }));
   function showProjectLink(){
     const hash=location.hash;
-    if(hash==='#motionflyer'||hash==='#mobile'||hash==='#projects'){
+    if(hash==='#motionflyer'||hash==='#mobile'||hash==='#projects'||hash==='#diks-ai'){
       activateTab(hash==='#motionflyer'?'motion':hash==='#mobile'?'mobile':'web');
-      document.getElementById('projects').scrollIntoView({behavior:'instant'});
+      document.getElementById(hash==='#diks-ai'?'diks-ai':'projects').scrollIntoView({behavior:'instant'});
     }
   }
   activateTab(location.hash==='#motionflyer'?'motion':location.hash==='#mobile'?'mobile':'web');
