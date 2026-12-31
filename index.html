@@ -423,6 +423,18 @@
     .diks-card .proj-info h3{font-size:27px}.hero-tags{gap:7px;margin-top:20px}
   }
 
+
+  .demo-link.show{display:flex;flex-direction:column}
+  .demo-link .proj-visual{background:var(--vc);flex:none}
+  .demo-link .proj-visual img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease)}
+  .demo-link:hover img,.demo-link:focus-visible img{transform:scale(1.04)}
+  .demo-link .film img{height:124%}
+  .demo-link .film span{position:absolute;padding:10px 22px;background:#c00;border-radius:14px;color:white;font-size:22px}
+  .demo-link:focus-visible{outline:3px solid #39715c;outline-offset:3px}
+  .demo-action{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:auto;padding:0 22px 22px;font-size:12px;color:var(--ink-soft)}
+  .demo-action b{background:#181818;color:white;padding:13px 17px;border-radius:99px;font-size:14px}
+  .demo-link:hover b{background:#245747}
+  @media(prefers-reduced-motion:reduce){.demo-link:hover img,.demo-link:focus-visible img{transform:none}}
 </style>
 </head>
 <body>
@@ -590,66 +602,66 @@
           <a class="flyer-link" href="assets/zelda.mp4" target="_blank" rel="noopener">Buka video ↗</a>
         </div>
       </article>
-      <div class="proj-card show" data-cat="web" style="--vc:#1c1c1c;">
-        <div class="proj-visual"><span class="glyph">TT</span><span class="corner">↗</span></div>
+      <a href="preview/?p=tasik" class="proj-card demo-link show" data-cat="web" style="--vc:#1c1c1c;">
+        <div class="proj-visual " aria-hidden="true"><img loading="lazy" src="preview/tasik.jpg" alt=""></div>
         <div class="proj-info">
           <div class="cat">Website · Personal Project</div>
           <h3>TasikTour</h3>
           <p>Katalog 23 destinasi wisata Tasikmalaya dengan halaman detail, ulasan pengguna, serta dashboard pengelolaan konten.</p>
           <div class="proj-tags"><span>PHP</span><span>SQLite</span><span>Tailwind</span></div>
         </div>
-      </div>
+      <div class="demo-action"><b>Coba preview →</b><span>Rekonstruksi · Data contoh</span></div></a>
 
-      <div class="proj-card show" data-cat="web" style="--vc:#2a2a2a;">
-        <div class="proj-visual"><span class="glyph">MF</span><span class="corner">↗</span></div>
+      <a href="preview/?p=mandani" class="proj-card demo-link show" data-cat="web" style="--vc:#2a2a2a;">
+        <div class="proj-visual " aria-hidden="true"><img loading="lazy" src="preview/mandani.jpg" alt=""></div>
         <div class="proj-info">
           <div class="cat">Point of Sale · Personal Project</div>
           <h3>Mandani Fotocopy POS</h3>
           <p>Sistem kasir untuk usaha fotocopy — transaksi, produk, dan laporan penjualan.</p>
           <div class="proj-tags"><span>PHP MVC</span><span>MySQL</span></div>
         </div>
-      </div>
+      <div class="demo-action"><b>Coba preview →</b><span>Rekonstruksi · Data contoh</span></div></a>
 
-      <div class="proj-card show" data-cat="web" style="--vc:#141414;">
-        <div class="proj-visual"><span class="glyph">UM</span><span class="corner">↗</span></div>
+      <a href="preview/?p=umkm" class="proj-card demo-link show" data-cat="web" style="--vc:#141414;">
+        <div class="proj-visual " aria-hidden="true"><img loading="lazy" src="preview/umkm.jpg" alt=""></div>
         <div class="proj-info">
           <div class="cat">Point of Sale · Personal Project</div>
           <h3>Aplikasi POS Kasir UMKM</h3>
           <p>Sistem kasir sederhana untuk pelaku UMKM, fokus pada kemudahan penggunaan.</p>
           <div class="proj-tags"><span>PHP MVC</span><span>MySQL</span></div>
         </div>
-      </div>
+      <div class="demo-action"><b>Coba preview →</b><span>Rekonstruksi · Data contoh</span></div></a>
 
-      <div class="proj-card show" data-cat="web" style="--vc:#232323;">
-        <div class="proj-visual"><span class="glyph">PF</span><span class="corner">↗</span></div>
+      <a href="/" class="proj-card demo-link show" data-cat="web" style="--vc:#232323;">
+        <div class="proj-visual " aria-hidden="true"><img loading="lazy" src="preview/pribadi.jpg" alt=""></div>
         <div class="proj-info">
           <div class="cat">Website · Personal Project</div>
           <h3>Portofolio Pribadi</h3>
           <p>Website portofolio pertama saya — profil, proyek, dan kemampuan teknis dalam satu halaman.</p>
           <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
         </div>
-      </div>
+      <div class="demo-action"><b>Buka versi aktif ↑</b></div></a>
 
       <!-- MOBILE / GAME -->
-      <div class="proj-card" data-cat="mobile" style="--vc:#202020;">
-        <div class="proj-visual"><span class="glyph">FK</span><span class="corner">↗</span></div>
+      <a href="preview/?p=keuangan" class="proj-card demo-link" data-cat="mobile" style="--vc:#202020;">
+        <div class="proj-visual " aria-hidden="true"><img loading="lazy" src="preview/keuangan.jpg" alt=""></div>
         <div class="proj-info">
           <div class="cat">Mobile App · Tim (Frontend)</div>
           <h3>Aplikasi Keuangan + AI Chatbot</h3>
           <p>Aplikasi pencatatan keuangan mobile dengan chatbot AI, dikembangkan bersama tim.</p>
           <div class="proj-tags"><span>Flutter</span><span>Dart</span></div>
         </div>
-      </div>
+      <div class="demo-action"><b>Coba preview →</b><span>Rekonstruksi · Data contoh</span></div></a>
 
-      <div class="proj-card" data-cat="mobile" style="--vc:#101010;">
-        <div class="proj-visual"><span class="glyph">LH</span><span class="corner">↗</span></div>
+      <a href="https://youtu.be/WdWGWWwc6eQ?is=UUkIoRDnJumg-v3R" target="_blank" rel="noopener noreferrer" class="proj-card demo-link" data-cat="mobile" style="--vc:#101010;">
+        <div class="proj-visual film" aria-hidden="true"><img loading="lazy" src="https://i.ytimg.com/vi/WdWGWWwc6eQ/hqdefault.jpg" alt=""><span>▶</span></div>
         <div class="proj-info">
           <div class="cat">Game · Global Game Jam Tasikmalaya</div>
           <h3>Leak Hunter</h3>
           <p>Game buatan tim 3 orang di ajang Global Game Jam Tasikmalaya. Peran: Game Design &amp; Programmer.</p>
           <div class="proj-tags"><span>Godot Engine</span><span>GDScript</span></div>
         </div>
-      </div>
+      <div class="demo-action"><b>Tonton di YouTube ↗</b></div></a>
     </div>
   </div>
 </section>
